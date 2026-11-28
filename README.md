@@ -16,9 +16,9 @@ El Backend fue desarrollado con **NestJS**, **TypeScript**, **TypeORM** y **Post
 ## Instalación y ejecución
 ## Instalar
 - npm install
-## Configurar variables de entorno
+## Configurar entorno
 - cp .env.example .env
-## Ejecutar el servidor en modo desarrollo
+## Ejecutar el servidor
 - npm run start:dev
 
 ## Documentación de Endpoints (Scalar)
