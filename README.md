@@ -43,5 +43,5 @@ El Backend fue desarrollado con **NestJS**, **TypeScript**, **TypeORM** y **Post
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone https://github.com/TU_USUARIO/TU_REPOSITORIO.git
-   cd TU_REPOSITORIO
+   git clone https://github.com/1mayr1/cine-api-nestjs.git
+   cd cine-api-nestjs
